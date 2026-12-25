@@ -27,7 +27,7 @@ This is a project demo, not an official municipal reporting channel. Do not subm
 
 ## Live preview
 
-![ FixMyWard — Civic Issue Reporting and Tracking live application screenshot](assets/fixmyward-showcase.png)
+![FixMyWard — Civic Issue Reporting and Tracking live application screenshot](assets/fixmyward-showcase.png)
 
 [Open the live application →](https://fixmyward-eight.vercel.app)
 
@@ -38,7 +38,7 @@ Open the live demo to inspect the map, filters, issue statuses, and reporting fl
 ## Repository contents
 
 - README.md — project overview, demo instructions, and scope notes.
-- ssets/ — a screenshot captured from the deployed application.
+- assets/ — a screenshot captured from the deployed application.
 
 ## Source and deployment
 
